@@ -62,7 +62,8 @@ const walk = (d) => { for (const x of readdirSync(d, { withFileTypes: true })) {
   let s = readFileSync(p, 'utf8');
   if (/<meta\s+http-equiv="refresh"/i.test(s)) continue;
   s = versioned(s.replace(/<nav class="sws-top"[\s\S]*?<\/nav>\n?/g, '').replace(/<a class="sws-version"[^>]*>[^<]*<\/a>/g, '').replace(/<link rel="stylesheet" href="\/assets\/sws-version\.css(\?v=[0-9a-f]+)?">\n?/g, ''), p).replace(/<\/head>/i, `${link}\n</head>`);
-  if (top) s = s.replace(/<body\b[^>]*>/i, (b) => `${b}\n${top}`);
+  // After the skip link when the page has one: axe's "region" rule exempts a skip link only while it comes first.
+  if (top) s = /<a class="skip"[^>]*>[^<]*<\/a>/.test(s) ? s.replace(/<a class="skip"[^>]*>[^<]*<\/a>/, (a) => `${a}\n${top}`) : s.replace(/<body\b[^>]*>/i, (b) => `${b}\n${top}`);
   // Inside the page's footer (a landmark), or in a footer of its own: axe's "region" rule (design.b, 20 Nov 2026).
   const last = s.lastIndexOf('</footer>');
   s = last >= 0 ? s.slice(0, last) + `${chip}\n` + s.slice(last) : s.replace(/<\/body>/i, `<footer class="sws-version-foot">${chip}</footer>\n</body>`);
