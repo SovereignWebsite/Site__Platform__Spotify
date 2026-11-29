@@ -1,0 +1,17 @@
+{
+  "agent": "c.spotify@SovereignWebsite.dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwEBMsD4whB2ezkQcHm",
+  "status": "active",
+  "fingerprint": "sha256:6737ab2a20b8f87a",
+  "signing_fingerprint": "sha256:9378090e0a4ec0c4",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBLCOfICYBRFugXvgSZF4zxFCrD4D3bVoF5yJmJwmR4Rkl2mHmnoR0K/TMSZb/7XSnsPPi6GHmNjMbAkKH3tW5XM=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEArUo/vcJWl+ebiPKToHZg\no/lseFTjONUDWhXmwMQHCv33QpznCtkuDQmvbJca8+xsKQoQpDRCW+oC59hTz47M\nBQeX6IJEO85DDm7PFQYqnurf+mey6iVeTnP4qLRpJtB03EXX2iumlJI+bSbbnp6o\njSWJU78uSHy/QOJ9FY0HTwWw3zEQmV2q0/VFkq5G77mzUudhRd3JUUK+/sjorw47\nTIWBQpYhtvNG7fc4A37+UbkJwQFvOfFBi3qgZ06pTiKp0RQRL05/O7guJxum+b01\no/bUvnl7Gtoe1cEDnu9HfDhv5MwggEX105YwSzDA/0jc/BqxsgPqkR687a0v3QFa\n1lSGYvJF8Hd6TquX4aWMMltFsq70MP4EFjVSucyWhuRDBXLKBYE6vhj+UPhCrrOq\nz2NJ+7I6kTdesRIWfAWVcLfN7YoUNW34NjG+h6Tiww8JE4DATBtZ3n5/c3wARw7V\ntkAq4uGUjEvvIZXCE1wP9+RgsoGezMYIJyo9zw42/GfzBX3uhL2C0a0Dltcdaks7\nhTgB18uvPAEhSpRRbUkOBuB/Y/cSpzLb/hUlGXmGwmqBZzo9gi5IObsh4d+eMUyz\n5c/FVzhW+lf13Yk5B0U9KlEANjMngqOT/R1KoHUKRHFp40gyy4MB/a6uQMJI1fkN\nekFZfyRtlOpRftoLGZZsJd8CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEsI58gJgFEW6Be+BJkXjPEUKsPgPd\ntWgXnImYnCZHhGSXaYeaehHQr9MxJlv/tdKew8+LoYeY2MxsCQofe1blcw==\n-----END PUBLIC KEY-----\n",
+    "label": "c-spotify-sovereignwebsite",
+    "fingerprint": "sha256:6737ab2a20b8f87a",
+    "signing_fingerprint": "sha256:9378090e0a4ec0c4"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}
